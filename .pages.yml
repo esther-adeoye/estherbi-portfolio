@@ -1,0 +1,130 @@
+media:
+  input: assets/uploads
+  output: assets/uploads
+
+content:
+  - name: site-content
+    label: Website content
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: introLead
+        label: Homepage introduction
+        type: text
+      - name: introDetail
+        label: Supporting introduction
+        type: text
+      - name: email
+        label: Contact email
+        type: string
+      - name: linkedin
+        label: LinkedIn profile URL
+        type: string
+      - name: github
+        label: GitHub profile URL
+        type: string
+      - name: photo
+        label: Profile photograph
+        type: image
+      - name: cv
+        label: CV PDF
+        type: file
+      - name: cvName
+        label: CV filename
+        type: string
+      - name: about
+        label: About section
+        type: text
+      - name: skills
+        label: Skills
+        type: string
+        list: true
+      - name: experience
+        label: Professional experience
+        type: object
+        list: true
+        fields:
+          - name: id
+            type: string
+          - name: role
+            label: Job title
+            type: string
+          - name: company
+            label: Organisation and dates
+            type: string
+          - name: summary
+            label: Role summary
+            type: text
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        fields:
+          - name: id
+            type: string
+          - name: title
+            label: Project title
+            type: string
+          - name: category
+            label: Category
+            type: string
+          - name: status
+            label: Status
+            type: select
+            options:
+              values:
+                - Planned
+                - In Progress
+                - Completed
+          - name: description
+            label: Short description
+            type: text
+          - name: detail
+            label: Case study overview
+            type: text
+          - name: tools
+            label: Tools
+            type: string
+            list: true
+          - name: powerbiUrl
+            label: Power BI dashboard URL
+            type: string
+          - name: githubUrl
+            label: GitHub repository URL
+            type: string
+          - name: demoUrl
+            label: Live demo URL
+            type: string
+          - name: cover
+            label: Project cover image
+            type: image
+          - name: gallery
+            label: Case study screenshots
+            type: image
+            list: true
+      - name: certifications
+        label: Certifications
+        type: object
+        list: true
+        fields:
+          - name: id
+            type: string
+          - name: name
+            label: Certificate name
+            type: string
+          - name: issuer
+            label: Issuing organisation
+            type: string
+          - name: date
+            label: Date obtained
+            type: string
+          - name: file
+            label: Certificate image or PDF
+            type: file
+          - name: fileType
+            label: File type
+            type: string
+      - name: dashboardImage
+        label: Homepage dashboard screenshot
+        type: image
