@@ -1,11 +1,8 @@
 {
-  "introLead": "I turn operational, financial and customer data into clear insights that support better business decisions.",
+  "introLead": "I turn operational, financial and customer data. Thank you or not.😎",
   "introDetail": "My experience includes operational performance analysis, management reporting and business intelligence. I use SQL, PostgreSQL, Power BI and Excel to investigate performance, communicate findings and support decision-making.",
-  "email": "",
   "linkedin": "https://www.linkedin.com/in/esther-adeoye/",
-  "github": "",
-  "photo": "assets/file_00000000dcf081f497a51ee8d0ed54c0.png",
-  "cv": "",
+  "photo": "/assets/file_00000000dcf081f497a51ee8d0ed54c0.png",
   "cvName": "Esther_Adeoye_CV.pdf",
   "about": "I approach analysis by clarifying the business question, validating the underlying data, investigating performance drivers and communicating findings in a way decision-makers can act on. My portfolio includes independent case studies using simulated data, clearly distinguished from my professional experience.",
   "skills": [
@@ -55,12 +52,7 @@
         "Pivot Charts",
         "Slicers",
         "Dashboard Design"
-      ],
-      "powerbiUrl": "",
-      "githubUrl": "",
-      "demoUrl": "",
-      "cover": "",
-      "gallery": []
+      ]
     },
     {
       "id": "pos",
@@ -72,12 +64,7 @@
       "tools": [
         "PostgreSQL",
         "Power BI"
-      ],
-      "powerbiUrl": "",
-      "githubUrl": "",
-      "demoUrl": "",
-      "cover": "",
-      "gallery": []
+      ]
     },
     {
       "id": "product",
@@ -89,12 +76,7 @@
       "tools": [
         "PostgreSQL",
         "Power BI"
-      ],
-      "powerbiUrl": "",
-      "githubUrl": "",
-      "demoUrl": "",
-      "cover": "",
-      "gallery": []
+      ]
     },
     {
       "id": "customers",
@@ -106,14 +88,7 @@
       "tools": [
         "PostgreSQL",
         "Power BI"
-      ],
-      "powerbiUrl": "",
-      "githubUrl": "",
-      "demoUrl": "",
-      "cover": "",
-      "gallery": []
+      ]
     }
-  ],
-  "certifications": [],
-  "dashboardImage": ""
+  ]
 }
