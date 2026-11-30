@@ -1,1 +1,119 @@
-
+{
+  "introLead": "I turn operational, financial and customer data into clear insights that support better business decisions.",
+  "introDetail": "My experience includes operational performance analysis, management reporting and business intelligence. I use SQL, PostgreSQL, Power BI and Excel to investigate performance, communicate findings and support decision-making.",
+  "email": "",
+  "linkedin": "https://www.linkedin.com/in/esther-adeoye/",
+  "github": "",
+  "photo": "assets/esther-portrait.png",
+  "cv": "",
+  "cvName": "Esther_Adeoye_CV.pdf",
+  "about": "I approach analysis by clarifying the business question, validating the underlying data, investigating performance drivers and communicating findings in a way decision-makers can act on. My portfolio includes independent case studies using simulated data, clearly distinguished from my professional experience.",
+  "skills": [
+    "SQL",
+    "PostgreSQL",
+    "Power BI",
+    "Power BI Power Query",
+    "Excel",
+    "Pivot Tables and Lookup Functions",
+    "Dashboard Development",
+    "KPI and Management Reporting",
+    "Data Modelling",
+    "Performance and Trend Analysis",
+    "Data Validation"
+  ],
+  "experience": [
+    {
+      "id": "aig",
+      "role": "Data Analyst",
+      "company": "African Industries Group (African Steel Mills) | Apr 2026 – Aug 2026",
+      "summary": "Analysed equipment breakdowns, recovery times and production delays; supported operational KPI reporting and monitoring of OEE, MTTR and MTBF."
+    },
+    {
+      "id": "leishton",
+      "role": "Analyst, Consulting & Advisory",
+      "company": "LeishTon",
+      "summary": "Consulting and advisory analytics experience."
+    },
+    {
+      "id": "freelance",
+      "role": "Data Analyst (BI) | Freelance",
+      "company": "Independent | Aug 2026 – Present",
+      "summary": "Developing an independent BI service focused on helping e-commerce businesses bring fragmented sales, advertising and cost data into a unified reporting view. Work includes offer development, prospective-client discovery and building portfolio case studies."
+    }
+  ],
+  "projects": [
+    {
+      "id": "ecommerce",
+      "title": "E-Commerce Net Profit & Ad Tracker",
+      "category": "E-commerce",
+      "status": "Completed",
+      "description": "An interactive Excel dashboard designed to help e-commerce businesses track revenue, net profit, advertising spend and product performance in one place. Provides insights into product profitability, marketing effectiveness and cost drivers to support better business decisions.",
+      "detail": "E-commerce businesses can struggle to understand true product and campaign profitability when revenue, advertising spend and product costs are tracked separately. This project brought those measures into one Excel dashboard using Pivot Tables, Pivot Charts and slicers. The analysis examined revenue, net profit, profit margin, advertising spend, ROAS, cost of goods sold and products sold. It highlighted products generating losses despite significant advertising spend, gaps between revenue and net profit, and the effect of advertising and product costs on overall profitability. Recommendations focused on reducing spend on loss-making products, reallocating budget towards stronger contributors, reviewing supplier costs and pricing, and testing bundles and upsells to improve average order value.",
+      "tools": [
+        "Microsoft Excel",
+        "Pivot Tables",
+        "Pivot Charts",
+        "Slicers",
+        "Dashboard Design"
+      ],
+      "powerbiUrl": "",
+      "githubUrl": "",
+      "demoUrl": "",
+      "cover": "",
+      "gallery": []
+    },
+    {
+      "id": "pos",
+      "title": "POS Terminal & Merchant Performance Analytics",
+      "category": "Payments",
+      "status": "In Progress",
+      "description": "A payments analytics case study examining POS terminal activity, merchant performance, transaction reliability and terminal utilisation using a simulated dataset in PostgreSQL and Power BI.",
+      "detail": "This project examines payment performance across merchants, POS terminals and transaction channels. I designed a relational PostgreSQL database with 11 tables and loaded 150,000 simulated transactions. The analysis covers transaction performance, terminal activity, merchant behaviour, regional performance and operational reliability. The September 2026 terminal validation identified 5,000 deployed terminals: 3,321 with at least one successful POS transaction, 1,471 with no POS transaction attempts and 208 with unsuccessful attempts only. These figures are based on a synthetic portfolio dataset and do not represent any payment company's operational data. Other transaction-value and revenue metrics will be added only after their validation is complete.",
+      "tools": [
+        "PostgreSQL",
+        "Power BI"
+      ],
+      "powerbiUrl": "",
+      "githubUrl": "",
+      "demoUrl": "",
+      "cover": "",
+      "gallery": []
+    },
+    {
+      "id": "product",
+      "title": "Digital Payments Product Adoption & User Engagement Analysis",
+      "category": "Product Analytics",
+      "status": "Planned",
+      "description": "This project focuses on understanding customer adoption, engagement and usage patterns across digital payment services. I will examine user activation, payment feature adoption, transaction behaviour and customer retention to identify opportunities to improve product experience and growth.",
+      "detail": "This project will examine customer onboarding, activation, payment feature adoption, usage frequency, transaction behaviour and retention across digital payment services. Using PostgreSQL and Power BI, I will analyse user journeys, feature adoption and cohort patterns to identify where customers engage, where adoption slows and where the product experience can be improved.",
+      "tools": [
+        "PostgreSQL",
+        "Power BI"
+      ],
+      "powerbiUrl": "",
+      "githubUrl": "",
+      "demoUrl": "",
+      "cover": "",
+      "gallery": []
+    },
+    {
+      "id": "customers",
+      "title": "Fintech Customer Success & Support Performance Analysis",
+      "category": "Customer Success",
+      "status": "Planned",
+      "description": "This project focuses on evaluating customer support performance and understanding the factors that influence customer satisfaction and retention in fintech. I will examine support ticket trends, response and resolution times, SLA compliance, customer feedback and recurring complaints to identify opportunities to improve customer experience and service delivery.",
+      "detail": "Customer support plays an important role in maintaining customer satisfaction and trust in fintech services. However, high support ticket volumes, delayed responses, unresolved complaints and recurring customer issues can affect the overall customer experience and contribute to customer dissatisfaction.\n\nThis project will focus on evaluating customer support performance and understanding the factors that influence customer satisfaction and retention. Using PostgreSQL, I will analyse customer support tickets, response and resolution times, SLA compliance, customer feedback and recurring complaints.\n\nMy analysis will examine support ticket trends, identify common customer issues, evaluate how efficiently support teams resolve complaints and assess customer satisfaction across different support channels.\n\nMy findings will help identify service delivery gaps, highlight recurring customer challenges and provide recommendations for improving response times, issue resolution, customer satisfaction and retention.",
+      "tools": [
+        "PostgreSQL",
+        "Power BI"
+      ],
+      "powerbiUrl": "",
+      "githubUrl": "",
+      "demoUrl": "",
+      "cover": "",
+      "gallery": []
+    }
+  ],
+  "certifications": [],
+  "dashboardImage": ""
+}
