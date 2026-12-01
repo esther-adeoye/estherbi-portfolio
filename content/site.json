@@ -134,7 +134,7 @@
       "issuer": "DataCamp",
       "date": "March 2026",
       "file": "/assets/data analysis in excel certificate.pdf",
-      "fileType": "application/pdf"
+      "fileType": "image/png"
     },
     {
       "id": "datacamp ",
@@ -142,7 +142,7 @@
       "issuer": "DataCamp",
       "date": "May 2026",
       "file": "/assets/Trend analysis in power bi).pdf",
-      "fileType": "application/pdf"
+      "fileType": "image/png"
     },
     {
       "id": "datacamp ",
@@ -150,7 +150,7 @@
       "issuer": "DataCamp ",
       "date": "Sep 2026",
       "file": "/assets/data connections in power bi.pdf",
-      "fileType": "application/pdf"
+      "fileType": "image/png"
     },
     {
       "id": "datacamp ",
@@ -158,7 +158,7 @@
       "issuer": "DataCamp ",
       "date": "Oct 2026",
       "file": "/assets/data modeling.pdf",
-      "fileType": "application/pdf"
+      "fileType": "image/png"
     }
   ],
   "dashboardImage": "/assets/Dashboard-overview-1.jpg"
