@@ -133,14 +133,29 @@
       "name": "Data Analysis in Excel ",
       "issuer": "DataCamp",
       "date": "March 2026",
-      "file": "/assets/data analysis in excel certificate.pdf"
+      "file": "/assets/data analysis in excel certificate.pdf",
+      "fileType": "PDF "
     },
     {
       "id": "datacamp ",
       "name": "Trend Analysis in Power BI ",
       "issuer": "DataCamp",
       "date": "May 2026",
-      "file": "/assets/Trend analysis in power bi).pdf"
+      "file": "/assets/Trend analysis in power bi).pdf",
+      "fileType": "PDF"
+    },
+    {
+      "id": "datacamp ",
+      "name": "Data Connections in Power BI ",
+      "issuer": "DataCamp ",
+      "date": "Sep 2026",
+      "file": "/assets/data connections in power bi.pdf",
+      "fileType": "PDF"
+    },
+    {
+      "id": "datacamp ",
+      "name": "Data Modelling ",
+      "issuer": "DataCamp "
     }
   ],
   "dashboardImage": "/assets/Dashboard-overview-1.jpg"
