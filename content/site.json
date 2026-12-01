@@ -66,7 +66,7 @@
       "id": "pos",
       "title": "POS Terminal & Merchant Performance Analytics",
       "category": "Payments",
-      "status": "In Progress",
+      "status": "Completed",
       "description": "A payments analytics case study examining POS terminal activity, merchant performance, transaction reliability and terminal utilisation using a simulated dataset in PostgreSQL and Power BI.",
       "detail": "This project examines payment performance across merchants, POS terminals and transaction channels. I designed a relational PostgreSQL database with 11 tables and loaded 150,000 simulated transactions. The analysis covers transaction performance, terminal activity, merchant behaviour, regional performance and operational reliability. The September 2026 terminal validation identified 5,000 deployed terminals: 3,321 with at least one successful POS transaction, 1,471 with no POS transaction attempts and 208 with unsuccessful attempts only. These figures are based on a synthetic portfolio dataset and do not represent any payment company's operational data. Other transaction-value and revenue metrics will be added only after their validation is complete.",
       "tools": [
