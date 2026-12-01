@@ -115,7 +115,8 @@
         "Power BI ",
         "DAX"
       ],
-      "powerbiUrl": "https://app.powerbi.com/view?r=eyJrIjoiMjBkMTNjYjEtNDQ0NC00ZjRjLWE3NzctMjkwOTliZTJiNGQxIiwidCI6IjgwM2U2MTdmLTFiZmMtNGU3My1hNzhjLWU0NzZlNTgyYzQ1OCJ9"
+      "powerbiUrl": "https://app.powerbi.com/view?r=eyJrIjoiMjBkMTNjYjEtNDQ0NC00ZjRjLWE3NzctMjkwOTliZTJiNGQxIiwidCI6IjgwM2U2MTdmLTFiZmMtNGU3My1hNzhjLWU0NzZlNTgyYzQ1OCJ9",
+      "cover": "/assets/Screenshot 2026-12-01 154603.png"
     }
   ],
   "dashboardImage": "/assets/Dashboard-overview-1.jpg"
