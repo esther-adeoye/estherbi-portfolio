@@ -5,6 +5,7 @@
   "linkedin": "https://www.linkedin.com/in/esther-adeoye/",
   "github": "https://github.com/esther-adeoye",
   "photo": "/assets/file_00000000dcf081f497a51ee8d0ed54c0.png",
+  "cv": "/assets/Esther_Adeoye_Master_CV.pdf",
   "cvName": "Esther_Adeoye_CV.pdf",
   "about": "I approach analysis by clarifying the business question, validating the underlying data, investigating performance drivers and communicating findings in a way decision-makers can act on. My portfolio includes independent case studies using simulated data, clearly distinguished from my professional experience.",
   "skills": [
@@ -18,7 +19,11 @@
     "KPI and Management Reporting",
     "Data Modelling",
     "Performance and Trend Analysis",
-    "Data Validation"
+    "Data Validation",
+    "Root Cause Analysis ",
+    "Data Cleaning ",
+    "Business Intelligence ",
+    "Dax"
   ],
   "experience": [
     {
