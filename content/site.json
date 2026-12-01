@@ -127,6 +127,13 @@
       "date": "August 2025",
       "file": "/assets/Google Data Analytics Certificate.pdf",
       "fileType": "PDF "
+    },
+    {
+      "id": "datacamp",
+      "name": "Data Analysis in Excel ",
+      "issuer": "DataCamp",
+      "date": "March 2026",
+      "file": "/assets/data analysis in excel certificate.pdf"
     }
   ],
   "dashboardImage": "/assets/Dashboard-overview-1.jpg"
