@@ -103,7 +103,10 @@
       ]
     },
     {
-      "id": "ecommerce"
+      "id": "ecommerce",
+      "title": "E-commerce Blended Profitability & Marketing Analysis ",
+      "category": "E-commerce ",
+      "status": "Completed"
     }
   ],
   "dashboardImage": "/assets/Dashboard-overview-1.png"
