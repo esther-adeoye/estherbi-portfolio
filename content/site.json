@@ -134,6 +134,13 @@
       "issuer": "DataCamp",
       "date": "March 2026",
       "file": "/assets/data analysis in excel certificate.pdf"
+    },
+    {
+      "id": "datacamp ",
+      "name": "Trend Analysis in Power BI ",
+      "issuer": "DataCamp",
+      "date": "May 2026",
+      "file": "/assets/Trend analysis in power bi).pdf"
     }
   ],
   "dashboardImage": "/assets/Dashboard-overview-1.jpg"
