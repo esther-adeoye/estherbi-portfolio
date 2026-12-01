@@ -101,6 +101,9 @@
         "PostgreSQL",
         "Power BI"
       ]
+    },
+    {
+      "id": "ecommerce"
     }
   ],
   "dashboardImage": "/assets/Dashboard-overview-1.png"
