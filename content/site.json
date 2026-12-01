@@ -155,7 +155,10 @@
     {
       "id": "datacamp ",
       "name": "Data Modelling ",
-      "issuer": "DataCamp "
+      "issuer": "DataCamp ",
+      "date": "Oct 2026",
+      "file": "/assets/data modeling.pdf",
+      "fileType": "PDF"
     }
   ],
   "dashboardImage": "/assets/Dashboard-overview-1.jpg"
