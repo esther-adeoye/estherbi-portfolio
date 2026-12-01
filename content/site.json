@@ -73,6 +73,7 @@
         "PostgreSQL",
         "Power BI"
       ],
+      "powerbiUrl": "https://app.powerbi.com/view?r=eyJrIjoiMjJlNzliOWUtMzNmMC00NGFmLWExMGMtYTA5NDhmY2RjMGNjIiwidCI6IjgwM2U2MTdmLTFiZmMtNGU3My1hNzhjLWU0NzZlNTgyYzQ1OCJ9",
       "githubUrl": "https://github.com/esther-adeoye/pos-merchant-performance-analysis",
       "cover": "/assets/Dashboard-overview.png"
     },
