@@ -108,13 +108,14 @@
       "category": "E-commerce ",
       "status": "Completed",
       "description": "Analysed product, customer and channel performance for a fictional Shopify brand, finding a loss-making Meta campaign hidden behind healthy blended ROAS and the gaps holding back growth.",
-      "detail": "A four-page Power BI dashboard for a fictional UK Shopify brand, built on synthetic data. It solves the \"8 tabs\" problem: instead of checking Meta Ads, Google Ads, GA4, Klaviyo and Shopify separately, you see advertising, revenue, product and customer data blended in one place. It answers four questions: Are we profitable? What's bleeding money? Who's coming back? What's worth selling?\nOver 12 months the brand made £161.59K in net revenue and £29.96K in profit, an 18.5% net margin. Blended marketing looked healthy (3.25x ROAS, £38 CAC, LTV:CAC of 3.3), but Meta's Prospecting - Cold campaign ran at 0.73x ROAS, a £3,615 net loss hidden by the stronger campaigns around it. Phone Case had the lowest profit in the catalogue because of pricing, and while 68% of customers buy again, retention drops sharply in the month after the first purchase, with email subscribers retaining far better.",
+      "detail": "A four-page Power BI dashboard for a fictional UK Shopify brand, built on synthetic data. It solves the \"8 tabs\" problem: instead of checking Meta Ads, Google Ads, GA4, Klaviyo and Shopify separately, you see advertising, revenue, product and customer data blended in one place. It answers four questions: Are we profitable? What's bleeding money? Who's coming back? What's worth selling?\nOver 12 months the brand made £161.59K in net revenue and £29.96K in profit, an 18.5% net margin. Blended marketing looked healthy (3.25x ROAS, £38 CAC, LTV:CAC of 3.3), but Meta's Prospecting-Cold campaign ran at 0.73x ROAS, a £3,615 net loss hidden by the stronger campaigns around it. Phone Case had the lowest profit in the catalogue because of pricing, and while 68% of customers buy again, retention drops sharply in the month after the first purchase, with email subscribers retaining far better.",
       "tools": [
         "Excel ",
         "Power query",
         "Power BI ",
         "DAX"
-      ]
+      ],
+      "powerbiUrl": "https://app.powerbi.com/view?r=eyJrIjoiMjBkMTNjYjEtNDQ0NC00ZjRjLWE3NzctMjkwOTliZTJiNGQxIiwidCI6IjgwM2U2MTdmLTFiZmMtNGU3My1hNzhjLWU0NzZlNTgyYzQ1OCJ9"
     }
   ],
   "dashboardImage": "/assets/Dashboard-overview-1.jpg"
