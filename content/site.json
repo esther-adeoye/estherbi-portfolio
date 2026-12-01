@@ -119,5 +119,15 @@
       "cover": "/assets/Screenshot 2026-12-01 154603.png"
     }
   ],
+  "certifications": [
+    {
+      "id": "google ",
+      "name": "Google Data Analytics professional certificate ",
+      "issuer": "Coursera ",
+      "date": "August 2025",
+      "file": "/assets/Google Data Analytics Certificate.pdf",
+      "fileType": "PDF "
+    }
+  ],
   "dashboardImage": "/assets/Dashboard-overview-1.jpg"
 }
