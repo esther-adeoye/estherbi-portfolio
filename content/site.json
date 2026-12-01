@@ -73,7 +73,8 @@
         "PostgreSQL",
         "Power BI"
       ],
-      "githubUrl": "https://github.com/esther-adeoye/pos-merchant-performance-analysis"
+      "githubUrl": "https://github.com/esther-adeoye/pos-merchant-performance-analysis",
+      "cover": "/assets/Dashboard-overview.png"
     },
     {
       "id": "product",
